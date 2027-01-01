@@ -1,4 +1,4 @@
-const CACHE = 'app-v4';
+const CACHE = 'app-v5';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './assets/main.js', './assets/f.woff2', './assets/i-192.png'];
 const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'cdn.jsdelivr.net'];
 
